@@ -1,12 +1,12 @@
 {
-    "date": "29.12.2026 - 09:57 (UTC)",
+    "date": "29.12.2026 - 21:29 (UTC)",
     "users": [
         {
             "downvotes": 67,
             "id": 969189,
             "name": "hedgehog11",
-            "postings": 28304,
-            "upvotes": 61495
+            "postings": 28336,
+            "upvotes": 61590
         },
         {
             "downvotes": 35,
@@ -96,8 +96,8 @@
             "downvotes": 47,
             "id": 173987,
             "name": "nixda15",
-            "postings": 20606,
-            "upvotes": 31016
+            "postings": 20615,
+            "upvotes": 31034
         },
         {
             "downvotes": 2,
@@ -131,15 +131,15 @@
             "downvotes": 196,
             "id": 504636,
             "name": "Nanunym",
-            "postings": 31499,
-            "upvotes": 80097
+            "postings": 31505,
+            "upvotes": 80106
         },
         {
             "downvotes": 307,
             "id": 98046,
             "name": "hosenwurm",
-            "postings": 45491,
-            "upvotes": 99283
+            "postings": 45508,
+            "upvotes": 99298
         },
         {
             "downvotes": 13,
@@ -166,8 +166,8 @@
             "downvotes": 223,
             "id": 514406,
             "name": "gugg",
-            "postings": 45026,
-            "upvotes": 113374
+            "postings": 45028,
+            "upvotes": 113381
         },
         {
             "downvotes": 21,
@@ -264,8 +264,8 @@
             "downvotes": 556,
             "id": 21273,
             "name": "angmar hexenk\u00f6nig",
-            "postings": 104495,
-            "upvotes": 250362
+            "postings": 104515,
+            "upvotes": 250414
         },
         {
             "downvotes": 7,
@@ -327,15 +327,15 @@
             "downvotes": 427,
             "id": 83730,
             "name": "hhgttg",
-            "postings": 125612,
-            "upvotes": 241160
+            "postings": 125628,
+            "upvotes": 241180
         },
         {
             "downvotes": 271,
             "id": 500138,
             "name": "derschwarzbaer",
-            "postings": 25041,
-            "upvotes": 56737
+            "postings": 25059,
+            "upvotes": 56795
         },
         {
             "downvotes": 4,
@@ -348,8 +348,8 @@
             "downvotes": 566,
             "id": 218644,
             "name": "Ro_Fl",
-            "postings": 73236,
-            "upvotes": 148201
+            "postings": 73240,
+            "upvotes": 148213
         },
         {
             "downvotes": 0,
@@ -397,8 +397,8 @@
             "downvotes": 91,
             "id": 505133,
             "name": "bluebirdfly",
-            "postings": 43788,
-            "upvotes": 86525
+            "postings": 43790,
+            "upvotes": 86532
         },
         {
             "downvotes": 3,
@@ -453,8 +453,8 @@
             "downvotes": 169,
             "id": 683056,
             "name": "Zirbomat",
-            "postings": 43994,
-            "upvotes": 112572
+            "postings": 44026,
+            "upvotes": 112673
         },
         {
             "downvotes": 0,
@@ -572,8 +572,8 @@
             "downvotes": 216,
             "id": 600689,
             "name": "Walter E. Kurtz",
-            "postings": 37867,
-            "upvotes": 71411
+            "postings": 37868,
+            "upvotes": 71418
         },
         {
             "downvotes": 0,
@@ -691,8 +691,8 @@
             "downvotes": 149,
             "id": 170480,
             "name": "Prinz Karasek",
-            "postings": 20016,
-            "upvotes": 44492
+            "postings": 20021,
+            "upvotes": 44520
         },
         {
             "downvotes": 1,
@@ -768,8 +768,8 @@
             "downvotes": 110,
             "id": 736188,
             "name": "zachbichl",
-            "postings": 57897,
-            "upvotes": 107116
+            "postings": 57926,
+            "upvotes": 107159
         },
         {
             "downvotes": 206,
@@ -810,8 +810,8 @@
             "downvotes": 387,
             "id": 787239,
             "name": "Benni Weiss",
-            "postings": 87197,
-            "upvotes": 145991
+            "postings": 87217,
+            "upvotes": 146029
         },
         {
             "downvotes": 288,
@@ -845,8 +845,8 @@
             "downvotes": 649,
             "id": 654383,
             "name": "Afra Schick",
-            "postings": 34626,
-            "upvotes": 61222
+            "postings": 34670,
+            "upvotes": 61289
         },
         {
             "downvotes": 0,
@@ -922,8 +922,8 @@
             "downvotes": 498,
             "id": 731821,
             "name": "p_klement",
-            "postings": 47429,
-            "upvotes": 59067
+            "postings": 47458,
+            "upvotes": 59097
         },
         {
             "downvotes": 0,
@@ -999,8 +999,8 @@
             "downvotes": 401,
             "id": 527649,
             "name": "subsiste_sermonem_statim",
-            "postings": 89377,
-            "upvotes": 177196
+            "postings": 89379,
+            "upvotes": 177202
         },
         {
             "downvotes": 1119,
@@ -1055,15 +1055,15 @@
             "downvotes": 266,
             "id": 521718,
             "name": "desperate",
-            "postings": 54829,
-            "upvotes": 94712
+            "postings": 54858,
+            "upvotes": 94750
         },
         {
             "downvotes": 130,
             "id": 746899,
             "name": "reva mai",
-            "postings": 43984,
-            "upvotes": 110114
+            "postings": 43994,
+            "upvotes": 110150
         },
         {
             "downvotes": 28,
@@ -1188,8 +1188,8 @@
             "downvotes": 184,
             "id": 533242,
             "name": "PostIer",
-            "postings": 85521,
-            "upvotes": 173967
+            "postings": 85548,
+            "upvotes": 174026
         },
         {
             "downvotes": 0,
@@ -1202,8 +1202,8 @@
             "downvotes": 650,
             "id": 639110,
             "name": "TheChakrus",
-            "postings": 90483,
-            "upvotes": 144338
+            "postings": 90485,
+            "upvotes": 144342
         },
         {
             "downvotes": 2,
@@ -1419,8 +1419,8 @@
             "downvotes": 357,
             "id": 65953,
             "name": "fluffer",
-            "postings": 85006,
-            "upvotes": 185155
+            "postings": 85052,
+            "upvotes": 185247
         },
         {
             "downvotes": 217,
@@ -1482,8 +1482,8 @@
             "downvotes": 226,
             "id": 65490,
             "name": "flux.",
-            "postings": 27224,
-            "upvotes": 55741
+            "postings": 27237,
+            "upvotes": 55760
         },
         {
             "downvotes": 0,
@@ -1553,14 +1553,14 @@
             "id": 129982,
             "name": "Lorem ipsum dolor sit amet",
             "postings": 16590,
-            "upvotes": 26395
+            "upvotes": 26396
         },
         {
             "downvotes": 109,
             "id": 680467,
             "name": "Isidor von Seevilla",
-            "postings": 29249,
-            "upvotes": 57013
+            "postings": 29260,
+            "upvotes": 57033
         },
         {
             "downvotes": 8,
@@ -1580,8 +1580,8 @@
             "downvotes": 48,
             "id": 230772,
             "name": "zatoichi",
-            "postings": 12868,
-            "upvotes": 20948
+            "postings": 12870,
+            "upvotes": 20952
         },
         {
             "downvotes": 4,
@@ -1594,8 +1594,8 @@
             "downvotes": 195,
             "id": 691260,
             "name": "Strange Alien",
-            "postings": 17351,
-            "upvotes": 28341
+            "postings": 17353,
+            "upvotes": 28346
         },
         {
             "downvotes": 6,
@@ -2190,7 +2190,7 @@
             "id": 76689,
             "name": "getmeifyoucan",
             "postings": 52321,
-            "upvotes": 101014
+            "upvotes": 101017
         },
         {
             "downvotes": 4,
@@ -2469,8 +2469,8 @@
             "downvotes": 354,
             "id": 787482,
             "name": "PerfectStranger78",
-            "postings": 65891,
-            "upvotes": 91102
+            "postings": 65959,
+            "upvotes": 91187
         },
         {
             "downvotes": 10,
@@ -2511,8 +2511,8 @@
             "downvotes": 89,
             "id": 181534,
             "name": "multi utility worker",
-            "postings": 11156,
-            "upvotes": 25858
+            "postings": 11161,
+            "upvotes": 25868
         },
         {
             "downvotes": 0,
@@ -2651,8 +2651,8 @@
             "downvotes": 161,
             "id": 701897,
             "name": "AlexandraG",
-            "postings": 45497,
-            "upvotes": 85552
+            "postings": 45515,
+            "upvotes": 85595
         },
         {
             "downvotes": 0,
@@ -2805,8 +2805,8 @@
             "downvotes": 12,
             "id": 66584,
             "name": "dieNausikaa",
-            "postings": 3996,
-            "upvotes": 8321
+            "postings": 3998,
+            "upvotes": 8325
         },
         {
             "downvotes": 0,
@@ -2917,8 +2917,8 @@
             "downvotes": 129,
             "id": 694608,
             "name": "Lametta",
-            "postings": 51763,
-            "upvotes": 66313
+            "postings": 51773,
+            "upvotes": 66326
         },
         {
             "downvotes": 113,
@@ -3673,15 +3673,15 @@
             "downvotes": 227,
             "id": 787886,
             "name": "dawn (denn immer wieder geht die Sonne auf)",
-            "postings": 82939,
-            "upvotes": 160295
+            "postings": 82945,
+            "upvotes": 160315
         },
         {
             "downvotes": 559,
             "id": 801938,
             "name": "Florestina",
-            "postings": 67488,
-            "upvotes": 152879
+            "postings": 67511,
+            "upvotes": 152946
         },
         {
             "downvotes": 0,
@@ -3778,8 +3778,8 @@
             "downvotes": 142,
             "id": 732632,
             "name": "FridoNarg",
-            "postings": 25345,
-            "upvotes": 41344
+            "postings": 25346,
+            "upvotes": 41346
         },
         {
             "downvotes": 0,
@@ -3827,8 +3827,8 @@
             "downvotes": 105,
             "id": 682647,
             "name": "TommyAUT",
-            "postings": 19083,
-            "upvotes": 49707
+            "postings": 19088,
+            "upvotes": 49718
         },
         {
             "downvotes": 0,
@@ -3932,8 +3932,8 @@
             "downvotes": 23,
             "id": 679483,
             "name": "enrico la talpa",
-            "postings": 12570,
-            "upvotes": 26138
+            "postings": 12575,
+            "upvotes": 26152
         },
         {
             "downvotes": 0,
@@ -4009,15 +4009,15 @@
             "downvotes": 274,
             "id": 795937,
             "name": "Nef",
-            "postings": 35668,
-            "upvotes": 72859
+            "postings": 35673,
+            "upvotes": 72880
         },
         {
             "downvotes": 33,
             "id": 1026082,
             "name": "Vis Telimus",
-            "postings": 4664,
-            "upvotes": 9478
+            "postings": 4681,
+            "upvotes": 9525
         },
         {
             "downvotes": 0,
@@ -4114,8 +4114,8 @@
             "downvotes": 817,
             "id": 13498,
             "name": "Bam Bam",
-            "postings": 99004,
-            "upvotes": 179097
+            "postings": 99006,
+            "upvotes": 179101
         },
         {
             "downvotes": 3,
@@ -4128,8 +4128,8 @@
             "downvotes": 52,
             "id": 805519,
             "name": "Die Gadse",
-            "postings": 12415,
-            "upvotes": 17698
+            "postings": 12431,
+            "upvotes": 17725
         },
         {
             "downvotes": 31,
@@ -4730,8 +4730,8 @@
             "downvotes": 110,
             "id": 95266,
             "name": "Ich bin kein Nickname, ich putz hier nur",
-            "postings": 12875,
-            "upvotes": 28274
+            "postings": 12879,
+            "upvotes": 28306
         },
         {
             "downvotes": 0,
@@ -5143,8 +5143,8 @@
             "downvotes": 192,
             "id": 752492,
             "name": "Anders Sj\u00f6gren",
-            "postings": 55488,
-            "upvotes": 105334
+            "postings": 55513,
+            "upvotes": 105381
         },
         {
             "downvotes": 0,
@@ -5388,8 +5388,8 @@
             "downvotes": 272,
             "id": 511143,
             "name": "stierwascherIn",
-            "postings": 70465,
-            "upvotes": 118474
+            "postings": 70477,
+            "upvotes": 118491
         },
         {
             "downvotes": 0,
@@ -5563,8 +5563,8 @@
             "downvotes": 62,
             "id": 210119,
             "name": "Tapabble",
-            "postings": 21655,
-            "upvotes": 50252
+            "postings": 21657,
+            "upvotes": 50256
         },
         {
             "downvotes": 0,
@@ -6736,11 +6736,11 @@
             "upvotes": 2
         },
         {
-            "downvotes": 201,
+            "downvotes": 202,
             "id": 677136,
             "name": "Falke51",
-            "postings": 67009,
-            "upvotes": 159812
+            "postings": 67080,
+            "upvotes": 159994
         },
         {
             "downvotes": 0,
@@ -7845,8 +7845,8 @@
             "downvotes": 85,
             "id": 743068,
             "name": "Zeedor",
-            "postings": 21322,
-            "upvotes": 44744
+            "postings": 21325,
+            "upvotes": 44765
         },
         {
             "downvotes": 0,
@@ -9616,8 +9616,8 @@
             "downvotes": 52,
             "id": 242249,
             "name": "berger940",
-            "postings": 9987,
-            "upvotes": 23048
+            "postings": 9993,
+            "upvotes": 23060
         },
         {
             "downvotes": 0,
@@ -9847,8 +9847,8 @@
             "downvotes": 572,
             "id": 905184,
             "name": "gader pemmer",
-            "postings": 97466,
-            "upvotes": 186893
+            "postings": 97472,
+            "upvotes": 186903
         },
         {
             "downvotes": 0,
@@ -9868,8 +9868,8 @@
             "downvotes": 50,
             "id": 798299,
             "name": "Barbabright",
-            "postings": 15096,
-            "upvotes": 26316
+            "postings": 15100,
+            "upvotes": 26321
         },
         {
             "downvotes": 0,
@@ -10512,8 +10512,8 @@
             "downvotes": 184,
             "id": 869604,
             "name": "Marina Marina Marina",
-            "postings": 54687,
-            "upvotes": 136384
+            "postings": 54699,
+            "upvotes": 136409
         },
         {
             "downvotes": 0,
@@ -11044,8 +11044,8 @@
             "downvotes": 411,
             "id": 43228,
             "name": "danielf",
-            "postings": 108544,
-            "upvotes": 196975
+            "postings": 108606,
+            "upvotes": 197087
         },
         {
             "downvotes": 0,
@@ -11219,8 +11219,8 @@
             "downvotes": 208,
             "id": 994668,
             "name": "WS+",
-            "postings": 36995,
-            "upvotes": 57830
+            "postings": 36997,
+            "upvotes": 57835
         },
         {
             "downvotes": 0,
@@ -11524,11 +11524,11 @@
             "upvotes": 0
         },
         {
-            "downvotes": 24,
+            "downvotes": 25,
             "id": 934576,
             "name": "Narrative Speaker",
-            "postings": 9497,
-            "upvotes": 11843
+            "postings": 9513,
+            "upvotes": 11874
         },
         {
             "downvotes": 31,
@@ -11688,8 +11688,8 @@
             "downvotes": 60,
             "id": 929212,
             "name": "Gray Rhino",
-            "postings": 17215,
-            "upvotes": 41563
+            "postings": 17224,
+            "upvotes": 41582
         },
         {
             "downvotes": 14,
@@ -11975,8 +11975,8 @@
             "downvotes": 266,
             "id": 936235,
             "name": "Laringo",
-            "postings": 30747,
-            "upvotes": 68971
+            "postings": 30772,
+            "upvotes": 69029
         },
         {
             "downvotes": 7,
@@ -12794,8 +12794,8 @@
             "downvotes": 27,
             "id": 985720,
             "name": "rana exigua",
-            "postings": 5769,
-            "upvotes": 12772
+            "postings": 5823,
+            "upvotes": 12871
         },
         {
             "downvotes": 0,
@@ -12815,8 +12815,8 @@
             "downvotes": 208,
             "id": 986454,
             "name": "emobsi 2.0",
-            "postings": 41188,
-            "upvotes": 112993
+            "postings": 41200,
+            "upvotes": 113024
         },
         {
             "downvotes": 7,
@@ -13627,8 +13627,8 @@
             "downvotes": 4,
             "id": 1022595,
             "name": "H. Back Lloyd",
-            "postings": 1880,
-            "upvotes": 4152
+            "postings": 1884,
+            "upvotes": 4157
         },
         {
             "downvotes": 6,
@@ -13872,8 +13872,8 @@
             "downvotes": 45,
             "id": 1028775,
             "name": "Resi Lienz",
-            "postings": 5632,
-            "upvotes": 10479
+            "postings": 5685,
+            "upvotes": 10561
         },
         {
             "downvotes": 0,
@@ -13928,8 +13928,8 @@
             "downvotes": 7,
             "id": 1031123,
             "name": "Rachel Green",
-            "postings": 822,
-            "upvotes": 2585
+            "postings": 826,
+            "upvotes": 2592
         },
         {
             "downvotes": 0,
@@ -13946,11 +13946,11 @@
             "upvotes": 58
         },
         {
-            "downvotes": 5,
+            "downvotes": 6,
             "id": 1030402,
             "name": "Das kleine Monster",
-            "postings": 2391,
-            "upvotes": 5411
+            "postings": 2496,
+            "upvotes": 5601
         },
         {
             "downvotes": 0,
@@ -13963,22 +13963,22 @@
             "downvotes": 17,
             "id": 1029382,
             "name": "goldmeerkatze",
-            "postings": 3730,
-            "upvotes": 4927
+            "postings": 3745,
+            "upvotes": 4934
         },
         {
-            "downvotes": 20,
+            "downvotes": 21,
             "id": 1032885,
             "name": "Neska",
-            "postings": 4027,
-            "upvotes": 12173
+            "postings": 4037,
+            "upvotes": 12255
         },
         {
             "downvotes": 2,
             "id": 1033098,
             "name": "Paywallpirate",
-            "postings": 712,
-            "upvotes": 1167
+            "postings": 719,
+            "upvotes": 1185
         },
         {
             "downvotes": 0,
@@ -14005,15 +14005,15 @@
             "downvotes": 30,
             "id": 634646,
             "name": "Fritz singt Arien vom Dach",
-            "postings": 6270,
-            "upvotes": 10733
+            "postings": 6281,
+            "upvotes": 10756
         },
         {
             "downvotes": 6,
             "id": 1034288,
             "name": "G. Baut",
-            "postings": 2313,
-            "upvotes": 4503
+            "postings": 2317,
+            "upvotes": 4524
         },
         {
             "downvotes": 4,
@@ -14061,8 +14061,8 @@
             "downvotes": 6,
             "id": 1035960,
             "name": "DerinderBimnebenEuchlautinsTelefonsudert",
-            "postings": 882,
-            "upvotes": 1348
+            "postings": 906,
+            "upvotes": 1366
         },
         {
             "downvotes": 5,
@@ -14089,8 +14089,8 @@
             "downvotes": 39,
             "id": 1036852,
             "name": "Zwackelmann der Alte",
-            "postings": 6803,
-            "upvotes": 12245
+            "postings": 6965,
+            "upvotes": 12508
         },
         {
             "downvotes": 0,
@@ -14142,11 +14142,11 @@
             "upvotes": 183
         },
         {
-            "downvotes": 0,
+            "downvotes": 1,
             "id": 1039812,
             "name": "qwertz12345",
-            "postings": 149,
-            "upvotes": 258
+            "postings": 173,
+            "upvotes": 305
         }
     ]
 }
